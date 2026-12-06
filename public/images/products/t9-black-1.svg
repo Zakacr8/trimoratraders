@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="matteBlack" x1="158" y1="90" x2="242" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1422"/>
+      <stop offset="30%" stop-color="#2A334B"/>
+      <stop offset="52%" stop-color="#3C4663"/>
+      <stop offset="80%" stop-color="#171D2E"/>
+      <stop offset="100%" stop-color="#0A0E18"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="140" y1="45" x2="260" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A7121"/>
+      <stop offset="40%" stop-color="#FCE49B"/>
+      <stop offset="70%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#7B5816"/>
+    </linearGradient>
+    <radialGradient id="shadowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1C274C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1C274C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="356" rx="84" ry="17" fill="url(#shadowB)"/>
+  <g fill="url(#goldTrim)" stroke="#5E4212" stroke-width="0.6">
+    <rect x="136" y="42" width="128" height="24" rx="2"/>
+    <rect x="145" y="34" width="4" height="12" rx="1"/><rect x="153" y="34" width="4" height="12" rx="1"/>
+    <rect x="161" y="34" width="4" height="12" rx="1"/><rect x="169" y="34" width="4" height="12" rx="1"/>
+    <rect x="177" y="34" width="4" height="12" rx="1"/><rect x="185" y="34" width="4" height="12" rx="1"/>
+    <rect x="193" y="34" width="4" height="12" rx="1"/><rect x="201" y="34" width="4" height="12" rx="1"/>
+    <rect x="209" y="34" width="4" height="12" rx="1"/><rect x="217" y="34" width="4" height="12" rx="1"/>
+    <rect x="225" y="34" width="4" height="12" rx="1"/><rect x="233" y="34" width="4" height="12" rx="1"/>
+    <rect x="241" y="34" width="4" height="12" rx="1"/><rect x="249" y="34" width="4" height="12" rx="1"/>
+  </g>
+  <path d="M168 66 L232 66 L224 106 L176 106 Z" fill="#1B2235"/>
+  <rect x="164" y="106" width="72" height="10" rx="3" fill="url(#goldTrim)"/>
+  <rect x="163" y="114" width="74" height="214" rx="11" fill="url(#matteBlack)" stroke="#0A0E18" stroke-width="1.2"/>
+  <!-- Grip Knurling Texture -->
+  <g stroke="#4B5675" stroke-width="1" opacity="0.45">
+    <line x1="172" y1="224" x2="228" y2="224"/><line x1="172" y1="232" x2="228" y2="232"/>
+    <line x1="172" y1="240" x2="228" y2="240"/><line x1="172" y1="248" x2="228" y2="248"/>
+    <line x1="172" y1="256" x2="228" y2="256"/><line x1="172" y1="264" x2="228" y2="264"/>
+    <line x1="172" y1="272" x2="228" y2="272"/><line x1="172" y1="280" x2="228" y2="280"/>
+  </g>
+  <rect x="178" y="122" width="8" height="186" rx="4" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="200" cy="172" r="20" fill="#0F172A" stroke="url(#goldTrim)" stroke-width="2"/>
+  <text x="200" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="#FCE49B">PRO</text>
+  <rect x="165" y="316" width="70" height="32" rx="8" fill="url(#goldTrim)"/>
+  <circle cx="200" cy="332" r="7" fill="#1C274C"/>
+  <circle cx="200" cy="332" r="2.5" fill="#22AD5C"/>
+</svg>

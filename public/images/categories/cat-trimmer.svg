@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="goldCyl" x1="155" y1="90" x2="245" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8C6219"/>
+      <stop offset="22%" stop-color="#E6C36A"/>
+      <stop offset="45%" stop-color="#FFF0B8"/>
+      <stop offset="68%" stop-color="#C99738"/>
+      <stop offset="90%" stop-color="#7D5614"/>
+      <stop offset="100%" stop-color="#B8872D"/>
+    </linearGradient>
+    <linearGradient id="goldCap" x1="165" y1="330" x2="235" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A2115"/>
+      <stop offset="30%" stop-color="#8A6A2C"/>
+      <stop offset="55%" stop-color="#E2BF6B"/>
+      <stop offset="85%" stop-color="#4A3819"/>
+      <stop offset="100%" stop-color="#1E1810"/>
+    </linearGradient>
+    <linearGradient id="bladeSteel" x1="145" y1="60" x2="255" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A762B"/>
+      <stop offset="30%" stop-color="#F7DDA0"/>
+      <stop offset="50%" stop-color="#FFF5D1"/>
+      <stop offset="75%" stop-color="#C99E44"/>
+      <stop offset="100%" stop-color="#7B591B"/>
+    </linearGradient>
+    <linearGradient id="neckDark" x1="168" y1="100" x2="232" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="40%" stop-color="#2B344C"/>
+      <stop offset="75%" stop-color="#1A2133"/>
+      <stop offset="100%" stop-color="#0E121B"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1C274C" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1C274C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1C274C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="engraving" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q4 2 8 8 T16 8" stroke="#6B4810" stroke-width="1.1" fill="none" opacity="0.45"/>
+      <path d="M0 14 Q4 8 8 14 T16 14" stroke="#FFF4C8" stroke-width="0.7" fill="none" opacity="0.35"/>
+      <circle cx="8" cy="4" r="1.3" fill="#6B4810" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Soft Studio Shadow -->
+  <ellipse cx="200" cy="356" rx="85" ry="18" fill="url(#floorShadow)"/>
+
+  <!-- T-Blade Teeth Row -->
+  <g fill="url(#bladeSteel)" stroke="#6B4D16" stroke-width="0.6">
+    <rect x="136" y="42" width="128" height="24" rx="2"/>
+    <rect x="144" y="34" width="4" height="12" rx="1"/>
+    <rect x="151" y="34" width="4" height="12" rx="1"/>
+    <rect x="158" y="34" width="4" height="12" rx="1"/>
+    <rect x="165" y="34" width="4" height="12" rx="1"/>
+    <rect x="172" y="34" width="4" height="12" rx="1"/>
+    <rect x="179" y="34" width="4" height="12" rx="1"/>
+    <rect x="186" y="34" width="4" height="12" rx="1"/>
+    <rect x="193" y="34" width="4" height="12" rx="1"/>
+    <rect x="200" y="34" width="4" height="12" rx="1"/>
+    <rect x="207" y="34" width="4" height="12" rx="1"/>
+    <rect x="214" y="34" width="4" height="12" rx="1"/>
+    <rect x="221" y="34" width="4" height="12" rx="1"/>
+    <rect x="228" y="34" width="4" height="12" rx="1"/>
+    <rect x="235" y="34" width="4" height="12" rx="1"/>
+    <rect x="242" y="34" width="4" height="12" rx="1"/>
+    <rect x="249" y="34" width="4" height="12" rx="1"/>
+  </g>
+  <!-- Blade Screw Plate -->
+  <rect x="156" y="54" width="88" height="22" rx="4" fill="#B88E38" stroke="#5E4212" stroke-width="1"/>
+  <circle cx="174" cy="65" r="4" fill="#3B2B10"/>
+  <circle cx="226" cy="65" r="4" fill="#3B2B10"/>
+  <line x1="171.5" y1="65" x2="176.5" y2="65" stroke="#E8C97A" stroke-width="1.2"/>
+  <line x1="223.5" y1="65" x2="228.5" y2="65" stroke="#E8C97A" stroke-width="1.2"/>
+
+  <!-- Blade Neck Mount -->
+  <path d="M168 74 L232 74 L224 108 L176 108 Z" fill="url(#neckDark)" stroke="#0B0E17" stroke-width="1"/>
+  <rect x="173" y="102" width="54" height="12" rx="3" fill="#D2A74A"/>
+
+  <!-- Main Cylindrical Body -->
+  <rect x="164" y="112" width="72" height="214" rx="10" fill="url(#goldCyl)" stroke="#704F14" stroke-width="1.2"/>
+  <!-- Engraved Vintage Pattern Overlay -->
+  <rect x="167" y="124" width="66" height="186" rx="6" fill="url(#engraving)"/>
+
+  <!-- Decorative Collar Rings -->
+  <rect x="162" y="114" width="76" height="8" rx="3" fill="#1C274C"/>
+  <rect x="162" y="122" width="76" height="4" rx="2" fill="#F2D785"/>
+  <rect x="163" y="314" width="74" height="6" rx="2" fill="#1C274C"/>
+
+  <!-- Emblem Medallion on Body -->
+  <circle cx="200" cy="186" r="22" fill="#1C274C" stroke="#F5DA8A" stroke-width="2"/>
+  <text x="200" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#F5DA8A">T9</text>
+
+  <!-- Subtle Specular Highlight Strip -->
+  <rect x="181" y="126" width="9" height="184" rx="4" fill="#FFFFFF" opacity="0.22"/>
+
+  <!-- Bottom Cap & Power Button -->
+  <path d="M166 322 L234 322 L230 344 Q230 350 222 350 L178 350 Q170 350 170 344 Z" fill="url(#goldCap)" stroke="#2E220D" stroke-width="1"/>
+  <ellipse cx="200" cy="349" rx="18" ry="3.5" fill="#101521"/>
+  <!-- LED Ring + Power Button -->
+  <circle cx="200" cy="336" r="7" fill="#1C274C" stroke="#3C50E0" stroke-width="1.5"/>
+  <path d="M200 332.5 L200 336" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M197.2 334 A3.6 3.6 0 1 0 202.8 334" stroke="#60A5FA" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="steelS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <radialGradient id="shBs" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1C274C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1C274C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="348" rx="135" ry="18" fill="url(#shBs)"/>
+  <!-- Barber Comb -->
+  <g transform="translate(80, 68)">
+    <rect x="0" y="0" width="38" height="252" rx="6" fill="#1C274C"/>
+    <g stroke="#1C274C" stroke-width="3" stroke-linecap="round">
+      <line x1="36" y1="14" x2="64" y2="14"/><line x1="36" y1="26" x2="64" y2="26"/>
+      <line x1="36" y1="38" x2="64" y2="38"/><line x1="36" y1="50" x2="64" y2="50"/>
+      <line x1="36" y1="62" x2="64" y2="62"/><line x1="36" y1="74" x2="64" y2="74"/>
+      <line x1="36" y1="86" x2="64" y2="86"/><line x1="36" y1="98" x2="64" y2="98"/>
+      <line x1="36" y1="110" x2="64" y2="110"/><line x1="36" y1="122" x2="64" y2="122"/>
+      <line x1="36" y1="138" x2="62" y2="138"/><line x1="36" y1="148" x2="62" y2="148"/>
+      <line x1="36" y1="158" x2="62" y2="158"/><line x1="36" y1="168" x2="62" y2="168"/>
+      <line x1="36" y1="178" x2="62" y2="178"/><line x1="36" y1="188" x2="62" y2="188"/>
+      <line x1="36" y1="198" x2="62" y2="198"/><line x1="36" y1="208" x2="62" y2="208"/>
+      <line x1="36" y1="218" x2="62" y2="218"/><line x1="36" y1="228" x2="62" y2="228"/>
+      <line x1="36" y1="238" x2="62" y2="238"/>
+    </g>
+  </g>
+  <!-- Stainless Hair Shears -->
+  <g transform="translate(190, 56)">
+    <path d="M52 0 L68 158 L54 166 L44 18 Z" fill="url(#steelS)" stroke="#475569"/>
+    <path d="M84 0 L58 158 L72 166 L92 18 Z" fill="url(#steelS)" stroke="#475569"/>
+    <circle cx="64" cy="148" r="6" fill="#D4AF37" stroke="#785A17"/>
+    <path d="M56 164 L40 226" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M72 164 L88 226" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="34" cy="248" r="24" stroke="#D4AF37" stroke-width="9" fill="none"/>
+    <circle cx="94" cy="248" r="24" stroke="#1C274C" stroke-width="9" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="gunmetal" x1="172" y1="100" x2="228" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="35%" stop-color="#64748B"/>
+      <stop offset="60%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="shNt" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1C274C" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#1C274C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="354" rx="64" ry="15" fill="url(#shNt)"/>
+  <!-- Rotary Tip -->
+  <path d="M188 46 Q200 34 212 46 L216 96 L184 96 Z" fill="#E2E8F0" stroke="#64748B"/>
+  <rect x="195" y="52" width="10" height="22" rx="3" fill="#1E293B"/>
+  <rect x="176" y="96" width="48" height="12" rx="3" fill="#D4AF37"/>
+  <rect x="172" y="108" width="56" height="224" rx="22" fill="url(#gunmetal)"/>
+  <rect x="192" y="156" width="16" height="44" rx="8" fill="#0F172A" stroke="#3C50E0" stroke-width="1.5"/>
+  <circle cx="200" cy="170" r="4" fill="#38BDF8"/>
+  <rect x="176" y="320" width="48" height="20" rx="8" fill="#1C274C"/>
+</svg>
